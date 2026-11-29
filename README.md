@@ -46,4 +46,4 @@ Training takes about one minute and overwrites `model.bin`.
 
 ## AI assistance
 
-I used an AI assistant for this project, mainly for code production and structural choices.
+I used an AI assistant on this project, mainly to help write the code and to understand the logic and the functions it uses.
