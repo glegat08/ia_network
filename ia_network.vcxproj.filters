@@ -25,6 +25,12 @@
     <Filter Include="src\dataset">
       <UniqueIdentifier>{6238DD6C-BB21-4C43-B127-BBD035C77B1F}</UniqueIdentifier>
     </Filter>
+    <Filter Include="include\app">
+      <UniqueIdentifier>{6C2E9A41-3B7D-4F58-9E12-A4D07C3B5E81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\app">
+      <UniqueIdentifier>{B91F4D27-8A63-4E0C-95D2-1F7E6A3C8D44}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -36,6 +42,45 @@
     <ClCompile Include="src\vision\hand_region.cpp">
       <Filter>src\vision</Filter>
     </ClCompile>
+    <ClCompile Include="src\vision\hand_segmentation.cpp">
+      <Filter>src\vision</Filter>
+    </ClCompile>
+    <ClCompile Include="src\vision\preprocessing.cpp">
+      <Filter>src\vision</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mlp\activation.cpp">
+      <Filter>src\mlp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mlp\layer.cpp">
+      <Filter>src\mlp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mlp\loss.cpp">
+      <Filter>src\mlp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mlp\network.cpp">
+      <Filter>src\mlp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\mlp\training.cpp">
+      <Filter>src\mlp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\dataset\fingers_loader.cpp">
+      <Filter>src\dataset</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\training_app.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\recognition_app.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\prediction_smoother.cpp">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\dataset\labels.cpp">
+      <Filter>src\dataset</Filter>
+    </ClCompile>
+    <ClCompile Include="src\dataset\augmentation.cpp">
+      <Filter>src\dataset</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\vision\camera.h">
@@ -43,6 +88,51 @@
     </ClInclude>
     <ClInclude Include="include\vision\hand_region.h">
       <Filter>include\vision</Filter>
+    </ClInclude>
+    <ClInclude Include="include\vision\hand_segmentation.h">
+      <Filter>include\vision</Filter>
+    </ClInclude>
+    <ClInclude Include="include\vision\preprocessing.h">
+      <Filter>include\vision</Filter>
+    </ClInclude>
+    <ClInclude Include="include\mlp\activation.h">
+      <Filter>include\mlp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\mlp\layer.h">
+      <Filter>include\mlp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\mlp\loss.h">
+      <Filter>include\mlp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\mlp\network.h">
+      <Filter>include\mlp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\mlp\sample.h">
+      <Filter>include\mlp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\mlp\training.h">
+      <Filter>include\mlp</Filter>
+    </ClInclude>
+    <ClInclude Include="include\dataset\labels.h">
+      <Filter>include\dataset</Filter>
+    </ClInclude>
+    <ClInclude Include="include\dataset\fingers_loader.h">
+      <Filter>include\dataset</Filter>
+    </ClInclude>
+    <ClInclude Include="include\dataset\augmentation.h">
+      <Filter>include\dataset</Filter>
+    </ClInclude>
+    <ClInclude Include="include\app\model_settings.h">
+      <Filter>include\app</Filter>
+    </ClInclude>
+    <ClInclude Include="include\app\training_app.h">
+      <Filter>include\app</Filter>
+    </ClInclude>
+    <ClInclude Include="include\app\recognition_app.h">
+      <Filter>include\app</Filter>
+    </ClInclude>
+    <ClInclude Include="include\app\prediction_smoother.h">
+      <Filter>include\app</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

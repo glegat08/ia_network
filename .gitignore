@@ -55,3 +55,6 @@ desktop.ini
 
 # opencv 5.1.0 prebuilt (opencv-5.1.0-windows.exe extracted here)
 external/opencv/
+
+# fingers dataset from kaggle (koryakinp/fingers)
+external/fingers/

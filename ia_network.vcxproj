@@ -90,13 +90,41 @@
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="src\app\prediction_smoother.cpp" />
+    <ClCompile Include="src\app\recognition_app.cpp" />
+    <ClCompile Include="src\app\training_app.cpp" />
+    <ClCompile Include="src\dataset\augmentation.cpp" />
+    <ClCompile Include="src\dataset\fingers_loader.cpp" />
+    <ClCompile Include="src\dataset\labels.cpp" />
     <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\mlp\activation.cpp" />
+    <ClCompile Include="src\mlp\layer.cpp" />
+    <ClCompile Include="src\mlp\loss.cpp" />
+    <ClCompile Include="src\mlp\network.cpp" />
+    <ClCompile Include="src\mlp\training.cpp" />
     <ClCompile Include="src\vision\camera.cpp" />
     <ClCompile Include="src\vision\hand_region.cpp" />
+    <ClCompile Include="src\vision\hand_segmentation.cpp" />
+    <ClCompile Include="src\vision\preprocessing.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="include\app\model_settings.h" />
+    <ClInclude Include="include\app\prediction_smoother.h" />
+    <ClInclude Include="include\app\recognition_app.h" />
+    <ClInclude Include="include\app\training_app.h" />
+    <ClInclude Include="include\dataset\augmentation.h" />
+    <ClInclude Include="include\dataset\fingers_loader.h" />
+    <ClInclude Include="include\dataset\labels.h" />
+    <ClInclude Include="include\mlp\activation.h" />
+    <ClInclude Include="include\mlp\layer.h" />
+    <ClInclude Include="include\mlp\loss.h" />
+    <ClInclude Include="include\mlp\network.h" />
+    <ClInclude Include="include\mlp\sample.h" />
+    <ClInclude Include="include\mlp\training.h" />
     <ClInclude Include="include\vision\camera.h" />
     <ClInclude Include="include\vision\hand_region.h" />
+    <ClInclude Include="include\vision\hand_segmentation.h" />
+    <ClInclude Include="include\vision\preprocessing.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
