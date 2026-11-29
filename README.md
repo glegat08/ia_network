@@ -43,3 +43,7 @@ Start the program from Visual Studio (F5): the trained network `model.bin` is re
 3. run `ia_network.exe train` (in Visual Studio: project properties > Debugging > Command Arguments = `train`)
 
 Training takes about one minute and overwrites `model.bin`.
+
+## AI assistance
+
+I used an AI assistant for this project, mainly for code production and structural choices.
